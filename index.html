@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1ER_EXAM_PARCIAL_PW_II</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>1ER_EXAM_PARCIAL_PW_II</h1>
+        <h2>Promedio de 5 notas</h2>
+
+        <label>Nota 1:</label>
+        <input type="number" id="nota1" min="0" max="20">
+
+        <label>Nota 2:</label>
+        <input type="number" id="nota2" min="0" max="20">
+
+        <label>Nota 3:</label>
+        <input type="number" id="nota3" min="0" max="20">
+
+        <label>Nota 4:</label>
+        <input type="number" id="nota4" min="0" max="20">
+
+        <label>Nota 5:</label>
+        <input type="number" id="nota5" min="0" max="20">
+
+        <button onclick="calcularPromedio()">Calcular promedio</button>
+
+        <div class="resultado" id="resultado">
+            Aquí aparecerá el resultado.
+        </div>
+
+        <table>
+            <tr>
+                <th>Promedio</th>
+                <th>Estado</th>
+            </tr>
+            <tr>
+                <td>18 a 20</td>
+                <td>Excelente</td>
+            </tr>
+            <tr>
+                <td>14 a 17.99</td>
+                <td>Bueno</td>
+            </tr>
+            <tr>
+                <td>11 a 13.99</td>
+                <td>Regular</td>
+            </tr>
+            <tr>
+                <td>0 a 10.99</td>
+                <td>Malo</td>
+            </tr>
+        </table>
+    </div>
+
+    <script src="examen.js"></script>
+
+</body>
+</html>
